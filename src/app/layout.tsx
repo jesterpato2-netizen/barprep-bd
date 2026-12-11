@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "BarPrep BD — Bar Council Exam Preparation",
-  description: "বার কাউন্সিল এনরোলমেন্ট পরীক্ষার প্রস্তুতি — MCQ পরীক্ষা, সাথে সাথে রেজাল্ট, অ্যাডমিন প্যানেল।",
+  description: "বার কাউন্সিল এনরোলমেন্ট পরীক্ষার প্রস্তুতি — MCQ পরীক্ষা, সাথে সাথে রেজাল্ট।",
   manifest: "/manifest.webmanifest",
   appleWebApp: { capable: true, statusBarStyle: "default", title: "BarPrep BD" },
 };
