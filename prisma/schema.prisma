@@ -1,0 +1,53 @@
+// Prisma schema — production database layer.
+// DEFAULT (demo): SQLite file, so the app runs on Vercel with zero database setup.
+//   DATABASE_URL="file:./dev.db"
+// PRODUCTION: switch provider to "postgresql" and set a free Neon/Supabase URL, e.g.
+//   DATABASE_URL="postgresql://user:password@host/db?sslmode=require"
+// then run: npm run db:push && npm run db:seed
+// NOTE: the demo UI stores exam results in the browser (localStorage) so the deployed
+// demo works immediately; the Prisma models below are the production data model and
+// the seed script mirrors the same sample data.
+generator client { provider = "prisma-client-js" }
+datasource db { provider = "sqlite" url = env("DATABASE_URL") }
+
+model Student {
+  id        String       @id
+  password  String
+  batch     String       @default("ব্যাচ ২০২৬-এ")
+  createdAt DateTime     @default(now())
+  results   ExamResult[]
+}
+
+model Subject {
+  id        String     @id
+  nameBn    String
+  nameEn    String
+  marks     Int
+  questions Question[]
+  results   ExamResult[]
+}
+
+model Question {
+  id        String  @id @default(cuid())
+  subjectId String
+  subject   Subject @relation(fields: [subjectId], references: [id])
+  text      String
+  options   String  // JSON array of 4 options
+  answer    Int     // index of correct option (0-3)
+  ref       String  // e.g. "CPC ধারা ১১"
+}
+
+model ExamResult {
+  id        String   @id @default(cuid())
+  studentId String
+  student   Student  @relation(fields: [studentId], references: [id])
+  subjectId String
+  subject   Subject  @relation(fields: [subjectId], references: [id])
+  correct   Int
+  wrong     Int
+  skipped   Int
+  total     Int
+  score     Float
+  passed    Boolean
+  date      DateTime @default(now())
+}
