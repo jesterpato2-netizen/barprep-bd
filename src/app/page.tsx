@@ -8,10 +8,9 @@ export default function Home() {
         <div className="mx-auto max-w-5xl px-5 py-10 sm:py-14">
           <p className="text-xs font-bold tracking-widest text-[#d4af37]">⚖️ BARPREP BD</p>
           <h1 className="mt-3 text-3xl font-extrabold leading-tight sm:text-5xl">Bar Council<br />Exam Preparation</h1>
-          <p className="mt-4 max-w-xl text-white/80">বার কাউন্সিল এনরোলমেন্ট পরীক্ষার প্রস্তুতি — ৭টি বিষয়ের MCQ পরীক্ষা, সাথে সাথে রেজাল্ট, আর অ্যাডমিন প্যানেলে পুরো রেজাল্ট শিট।</p>
+          <p className="mt-4 max-w-xl text-white/80">বার কাউন্সিল এনরোলমেন্ট পরীক্ষার প্রস্তুতি — ৭টি বিষয়ের MCQ পরীক্ষা, সাথে সাথে রেজাল্ট।</p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:max-w-md">
             <Link href="/login" className="btn !bg-white !text-[#0b3d2e]">শিক্ষার্থী লগইন →</Link>
-            <Link href="/admin/login" className="btn !bg-transparent border border-white/60">অ্যাডমিন লগইন</Link>
           </div>
           <p className="mt-4 text-sm text-white/60">📱 ফোনে অ্যাপের মতো চালাতে ব্রাউজার থেকে “Add to Home Screen” করুন।</p>
         </div>
@@ -39,7 +38,7 @@ export default function Home() {
         <div className="mt-8 grid gap-3 sm:grid-cols-3 text-sm">
           <div className="card p-4"><b>✓ সাথে সাথে রেজাল্ট</b><p className="text-slate-500">পরীক্ষা শেষেই স্কোর, শতাংশ, পাস/ফেল আর সঠিক উত্তর দেখা যায়।</p></div>
           <div className="card p-4"><b>✓ নেগেটিভ মার্কিং</b><p className="text-slate-500">আসল পরীক্ষার মতো ভুল উত্তরে −০.২৫ নম্বর কাটা হয়।</p></div>
-          <div className="card p-4"><b>✓ অ্যাডমিন প্যানেল</b><p className="text-slate-500">শিক্ষার্থী তৈরি, প্রশ্ন যোগ, আর সবার রেজাল্ট শিট এক জায়গায়।</p></div>
+          <div className="card p-4"><b>✓ ভুল উত্তরের ব্যাখ্যা</b><p className="text-slate-500">কোন প্রশ্নে ভুল হলো, সঠিক উত্তর কী — রেজাল্টেই দেখা যায়।</p></div>
         </div>
         <p className="mt-8 text-center text-xs text-slate-400">© 2026 BarPrep BD — Bar Council Coaching Centre • ডেমো সংস্করণ</p>
       </section>

@@ -1,7 +1,6 @@
 "use client";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import Link from "next/link";
 import { DEMO_ACCOUNTS } from "@/lib/data";
 import { setSession } from "@/lib/store";
 
@@ -45,9 +44,8 @@ export default function StudentLogin() {
           </form>
           <div className="mt-5 rounded-xl bg-amber-50 p-4 text-sm">
             <b>Demo Login</b><br />Student: <code className="font-bold">demo123 / 1234</code>
-            <p className="mt-1 text-xs text-slate-500">শিক্ষার্থীদের নিজ নিজ ID ও পাসওয়ার্ড থাকবে — অ্যাডমিন প্যানেল থেকে তৈরি করা হয়।</p>
+            <p className="mt-1 text-xs text-slate-500">শিক্ষার্থীদের নিজ নিজ ID ও পাসওয়ার্ড থাকবে।</p>
           </div>
-          <p className="mt-5 text-center text-sm text-slate-500">অ্যাডমিন? <Link href="/admin/login" className="font-bold text-[#0b3d2e] underline">অ্যাডমিন লগইন →</Link></p>
           <p className="mt-3 text-center text-xs text-slate-400">📱 ফোনে অ্যাপের মতো বসাতে হোম স্ক্রিনে যোগ করুন</p>
         </div>
       </section>
