@@ -6,12 +6,12 @@ export default function Home() {
     <main className="min-h-screen">
       <header className="bg-[#0b3d2e] text-white">
         <div className="mx-auto max-w-5xl px-5 py-10 sm:py-14">
-          <p className="text-xs font-bold tracking-widest text-[#d4af37]">⚖️ BARPREP BD</p>
+          <div className="flex items-center justify-between gap-3">
+            <p className="text-xs font-bold tracking-widest text-[#d4af37]">⚖️ BARPREP BD</p>
+            <Link href="/login" className="shrink-0 rounded-full bg-white px-4 py-1.5 text-sm font-bold text-[#0b3d2e]">শিক্ষার্থী লগইন →</Link>
+          </div>
           <h1 className="mt-3 text-3xl font-extrabold leading-tight sm:text-5xl">Bar Council<br />Exam Preparation</h1>
           <p className="mt-4 max-w-xl text-white/80">বার কাউন্সিল এনরোলমেন্ট পরীক্ষার প্রস্তুতি — ৭টি বিষয়ের MCQ পরীক্ষা, সাথে সাথে রেজাল্ট।</p>
-          <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:max-w-md">
-            <Link href="/login" className="btn !bg-white !text-[#0b3d2e]">শিক্ষার্থী লগইন →</Link>
-          </div>
           <p className="mt-4 text-sm text-white/60">📱 ফোনে অ্যাপের মতো চালাতে ব্রাউজার থেকে “Add to Home Screen” করুন।</p>
         </div>
       </header>
